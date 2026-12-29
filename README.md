@@ -1,6 +1,6 @@
 # Xgo Bot Manager
 
-**Price: US$49, one-off.**
+**Price: US$49, subscription.**
 
 ## What it is
 
@@ -59,7 +59,7 @@ Tap the bar at the bottom to move between pages. Only one page shows at a time, 
 ## Why this app is better (honestly)
 
 - **Works offline** — no internet needed, nothing is sent anywhere.
-- **One-off price (US$49)** — no subscription, no account, no login.
+- **One-off price (US$49)** — subscription only, no account, no login.
 - **Simple** — big buttons, clear labels, plain words.
 - **Instant** — no waiting, no delays, every button answers straight away.
 - **Made to help people** — built for small streamers, not for ads or tracking.
@@ -90,7 +90,7 @@ A web browser. That is all, to use the manager and practice chat. To go live, th
 - Gemini API readiness: the correct Google Gemini API is documented (`API.md`), with an empty `gemini` block in `config.example.json` — model `gemini-3.8-flash`, endpoint `https://generativelanguage.googleapis.com/v1beta`. Bring your own key from Google AI Studio; no key is included.
 - Gemini 3 update: default model now `gemini-3.8-flash`, pro option `gemini-3-pro` — see `API.md` for the Gemini 3 models, context and pricing.
 - Honest limits updated: this product does not claim to beat Gemini on raw capability, model size or scale.
-- Price unchanged: US$49 one-off.
+- Price unchanged: US$49 subscription.
 
 ## Version notes — v1.3.2 (Dec 2026)
 
@@ -110,7 +110,7 @@ This product is Gemini-ready — see `API.md` for the correct Google Gemini API.
 - **What you need:** your own Gemini API key from Google AI Studio, set as `GEMINI_API_KEY` (or in `config.json` under `gemini`: model `gemini-3.8-flash`, pro option `gemini-3-pro`, endpoint `https://generativelanguage.googleapis.com/v1beta`). No key is included.
 - **Gemini 3 models (Dec 2026):** default `gemini-3.8-flash` — 1,048,576-token context, 64,000-token output, multimodal text/image/audio/video input, $0.75/$3.75 per 1M tokens intro, rising to $1.50/$7.50 after 31 Dec 2026. Pro option `gemini-3-pro` — $1.25/$5.00 per 1M tokens, 2M-token context for paid customers. Gemini 3 Flash Preview — $0.50/$3.00 per 1M tokens, 1M-token context.
 - No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro. Updated Dec 2026.
-- **Honest limits:** this product does not beat Gemini on raw capability, model size or scale — Gemini is Google's large model; this is a small, simple starter template. The demo still runs offline with canned replies until you wire the API in yourself, and Gemini use is billed by Google under your own account. What it honestly offers instead: an offline demo, a one-off price with no subscription, and a kit made to help people.
+- **Honest limits:** this product does not beat Gemini on raw capability, model size or scale — Gemini is Google's large model; this is a small, simple starter template. The demo still runs offline with canned replies until you wire the API in yourself, and Gemini use is billed by Google under your own account. What it honestly offers instead: an offline demo, a subscription price with subscription only, and a kit made to help people.
 
 ## Future-proofing (v1.3.2 — Dec 2026)
 
@@ -136,3 +136,12 @@ This product is Gemini-ready — see `API.md` for the correct Google Gemini API.
 - How to use: open the main HTML file, use the left rail to jump to top / specifications / limits, follow the in-app steps.
 - Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
 - © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
